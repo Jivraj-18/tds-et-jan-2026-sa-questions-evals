@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Input CSVs — contain student hall ticket numbers
+*.csv
+!output/graded_results.csv
+
+# User-ID mapping — contains hall ticket ↔ user_id — NEVER push
+output/user_id_map.csv
+
+# Checkpoint file
+output/.checkpoint.json
+
+# Python
+__pycache__/
+*.pyc
